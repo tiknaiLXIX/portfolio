@@ -271,7 +271,7 @@ function Hero() {
 
 /* ---------- about ---------- */
 
-function About() {
+function About({ onOpen }) {
   const work = experience.filter((e) => !e.role.startsWith('Bachelor'));
   const study = experience.filter((e) => e.role.startsWith('Bachelor'));
   return (
@@ -289,6 +289,17 @@ function About() {
                 </div>
                 <p className="timeline-org">{e.where}</p>
                 <ul>{e.points.map((pt) => <li key={pt}>{pt}</li>)}</ul>
+                {e.photos && (
+                  <ul className="photo-strip" style={{ '--n': Math.min(e.photos.length, 5) }} aria-label={`Photos from ${e.where.split(' · ')[0]}`}>
+                    {e.photos.map((ph) => (
+                      <li key={ph.src}>
+                        <button className="photo-thumb" onClick={() => onOpen(ph)} aria-label={`Enlarge: ${ph.alt}`}>
+                          <img src={ph.src} alt={ph.alt} loading="lazy" />
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </li>
             ))}
           </ol>
@@ -578,7 +589,7 @@ export default function App() {
       <Topbar active={active} />
       <main className="container" id="main">
         <Hero />
-        <About />
+        <About onOpen={setZoomed} />
         <Skills />
         <Projects onOpen={setZoomed} />
       </main>

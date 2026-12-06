@@ -176,6 +176,11 @@ export const projects = [
     category: 'Electronics',
     meta: 'UNIDUS COMMUNITY CENTRE · INTERNSHIP',
     title: 'Fail-safe Oil Pump Motor Controller',
+    image: { src: 'assets/unidus/motor-starter-sketch.jpg', alt: 'Whiteboard sketch of the motor starter: circuit breaker, contactor, overload relay and timed relay' },
+    extraImages: [
+      { src: 'assets/unidus/pump-control-enclosure.jpg', alt: 'Pump control enclosure: Schneider TeSys contactor, overload relay, timer relay and isolator', label: 'View the pump control enclosure →' },
+      { src: 'assets/unidus/pump-skid.jpg', alt: 'Pump skid with its 415 V control panel, emergency stop and plate heat exchanger', label: 'View the pump skid →' },
+    ],
     body: 'Designed relay-logic motor control for an oil pump system so it fails to a safe state. Simulated the circuit in Falstad and modelled the enclosure in Autodesk Inventor.',
     tags: ['Relay logic', 'Falstad', 'Inventor'],
   },
@@ -225,6 +230,12 @@ export const experience = [
       'Designed and evaluated optimal and Takagi–Sugeno fuzzy controllers for aircraft and UAV longitudinal dynamics using modelling, LMI optimisation and MATLAB/Simulink.',
       'Presented the methodology and findings to academic staff.',
     ],
+    photos: [
+      { src: 'assets/agu/uav-flight-telemetry.jpg', alt: "The lab's fixed-wing UAV flight test footage beside its simulation, with roll, pitch, yaw and altitude telemetry" },
+      { src: 'assets/agu/uav-airframes.jpg', alt: 'FX-79 flying-wing UAV airframes on the lab bench' },
+      { src: 'assets/agu/with-faculty.jpg', alt: 'At Aoyama Gakuin University during the internship' },
+      { src: 'assets/agu/lab-team.jpg', alt: 'With students from the lab at Aoyama Gakuin University' },
+    ],
   },
   {
     when: 'Nov 2025 – Feb 2026',
@@ -233,6 +244,13 @@ export const experience = [
     points: [
       'Supported facility maintenance and projects, including building repairs, supplier coordination, technical proposal reviews and a solar and battery system upgrade.',
       'Designed and validated a fail-safe relay-logic motor controller for an oil pump system.',
+    ],
+    photos: [
+      { src: 'assets/unidus/pump-skid.jpg', alt: 'Pump skid with its 415 V control panel, emergency stop and plate heat exchanger' },
+      { src: 'assets/unidus/pump-control-enclosure.jpg', alt: 'Pump control enclosure: Schneider TeSys contactor, overload relay, timer relay and isolator' },
+      { src: 'assets/unidus/motor-starter-sketch.jpg', alt: 'Whiteboard sketch of the motor starter: circuit breaker, contactor, overload relay and timed relay' },
+      { src: 'assets/unidus/soft-starter-panel.jpg', alt: 'Inside a motor control panel: ABB soft starter, contactors, circuit breakers and 24 V supply' },
+      { src: 'assets/unidus/panel-build.jpg', alt: 'Control panel backplate during assembly, with DIN rails, terminals and network I/O' },
     ],
   },
   {

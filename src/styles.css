@@ -193,6 +193,12 @@ main.container { display: grid; gap: 16px; padding-top: 24px; }
 .timeline-org { margin-top: 2px; color: var(--text-muted); font-size: 0.85rem; font-weight: 700; }
 .timeline-item ul { display: grid; gap: 6px; margin-top: 10px; padding-left: 18px; list-style: disc outside; color: var(--text-body); font-size: 0.9rem; line-height: 1.65; }
 .timeline-item li::marker { color: var(--border-strong); }
+.photo-strip { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
+.photo-thumb { display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 1px solid var(--border); background: var(--surface-muted); cursor: zoom-in; overflow: hidden; transition: border-color 0.2s, transform 0.2s var(--ease); }
+.photo-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s var(--ease); }
+.photo-thumb:hover { border-color: var(--accent-bright); transform: translateY(-2px); }
+.photo-thumb:hover img { transform: scale(1.06); }
+@media (max-width: 480px) { .photo-strip { grid-template-columns: repeat(min(var(--n, 5), 3), minmax(0, 1fr)); } }
 .award-list { display: grid; gap: 10px; }
 .award-item {
   display: flex; align-items: center; gap: 12px; padding: 14px 16px;
